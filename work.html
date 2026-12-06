@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work | Deeksha Kashyap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="work-page">
+  <header class="bar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Deeksha Kashyap</a>
+      <nav aria-label="Pages">
+        <a href="index.html">Home</a>
+        <a href="work.html" aria-current="page">Work</a>
+        <a href="personal.html">Personal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Work</h1>
+
+    <section class="projects-section">
+      <h2>Selected Projects</h2>
+      <!-- Tip: to show 2-3 photos in a project's popup, list comma-separated paths in data-img="..." -->
+      <div class="projects-grid">
+
+        <!-- Project 1: EEG -->
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+          data-title="Generating EEG signals with diffusion models" data-img="photos/eeg.png, project-eeg.png"
+          data-desc="Brain-computer interfaces need large amounts of EEG data, which is hard to collect. With a research team at PES University's Center for Innovation and Entrepreneurship, we worked on generating synthetic EEG for motor imagery in the spectral domain. The diffusion model was conditioned on the type of movement to produce the signals, and a calibration step in the frequency domain then corrected them. This work was accepted for oral presentation at IEEE EMBC 2026.">
+          <div class="card-media">
+            <img src="photos/eeg.png" alt="Generating EEG signals with diffusion models" onerror="this.remove()">
+          </div>
+          <div class="card-content">
+            <h3>Generating EEG signals with diffusion models</h3>
+            <p>Synthetic brain signals for motor imagery, accepted at IEEE EMBC 2026.</p>
+          </div>
+        </article>
+
+        <!-- Project 2: Sycophancy -->
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+          data-title="Sycophancy in language models" data-img="photos/syco.png, photos/syco2.png"
+          data-desc="We measured how small open-source language models behave under social pressure. We built multi-turn conversations with different kinds of social pressure, such as confident disagreement, appeals to experts, and claims that other AI systems agree. Models usually gave in at the first pushback and held on to wrong answers more firmly than correct ones.">
+          <div class="card-media">
+            <img src="photos/syco.png" alt="Sycophancy in language models" onerror="this.remove()">
+          </div>
+          <div class="card-content">
+            <h3>Sycophancy in language models</h3>
+            <p>How often do small open-source LLMs abandon correct answers under pressure?</p>
+          </div>
+        </article>
+
+        <!-- Project 3: Causal -->
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+          data-title="Causal link prediction in geopolitical event graphs"
+          data-img="photos/causal.png, photos/causal2.png"
+          data-desc="I built an interpretable causal hypergraph from human-annotated causal news event pairs. It provides multi-hop causal chains that you can trace step by step. In my evaluation, it recovered hidden causal chains more accurately than pairwise, text-similarity, and LLM (Qwen3-14B) baselines.">
+          <div class="card-media">
+            <img src="photos/causal.png" alt="Causal link prediction in geopolitical event graphs"
+              onerror="this.remove()">
+          </div>
+          <div class="card-content">
+            <h3>Causal link prediction in geopolitical event graphs</h3>
+            <p>A causal hypergraph that traces multi-hop chains through news events.</p>
+          </div>
+        </article>
+
+        <!-- Project 4: Hyperspectral -->
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog"
+          data-title="Learned compression for hyperspectral images"
+          data-img="photos/hsi_white.png, project-compression.png, photos/unmixdiff.png"
+          data-desc="At BITS Pilani, I tested whether an adapted learned-compression pipeline for hyperspectral images could be better than a purpose-built architecture. I reproduced the UnmixDiff codebase and integrated an EntropyBottleneck component from the CompressAI library; I saw, qualitatively and quantitatively, that the adapted architecture was worse.">
+          <div class="card-media">
+            <img src="photos/hsi_white.png" alt="Learned compression for hyperspectral images" onerror="this.remove()">
+          </div>
+          <div class="card-content">
+            <h3>Learned compression for hyperspectral images</h3>
+            <p>Do you need a purpose-built architecture for accurate compression?</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="publications-section">
+      <h2>Publications</h2>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>Class-Conditioned Diffusion-Based EEG Generation for Motor Imagery in the Spectral Domain</h3>
+          <p class="where">Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+            (EMBC), 2026; presented as the first author.</p>
+          <p class="where"><i><b>Deeksha Kashyap</b>, Srirama V Swamy, Chaitanya Makkar, Gowri Srinivasa</i></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>Measuring Sycophancy in Small Open Source LLMs Using a Validation-Seeking User Persona</h3>
+          <p class="where">Under review (double-blind)</p>
+          <p class="where"><i>Srirama V Swamy*, <b>Deeksha Kashyap*</b>, Ashwini M Joshi</i></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">Nov 2026</div>
+        <div>
+          <h3>How Did Event A Lead to Event E? Evidence-Backed Causal Chains across News Articles</h3>
+          <p class="where">Under review at International Conference on Computer Supported Cooperative Work in Design
+            (CSCWD) 2027</p>
+          <p class="where"><i>Amogh Varsh*, Darshana Muraly*, <b>Deeksha Kashyap*</b>, Srirama V Swamy*, Surabhi
+              Narayan</i></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards-section">
+      <h2>Awards</h2>
+      <div class="entry">
+        <div class="when">July 2026</div>
+        <div>
+          <h3>Prof. MRD Scholarship, PES University</h3>
+          <p class="where">Top 5% of students by CGPA for 6 consecutive semesters, with a 50% tuition scholarship.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="when">2026</div>
+        <div>
+          <h3>IEEE EMBC Student Travel Grant</h3>
+          <p class="where">$1,000 to present my first-authored EEG generation work as an oral presentation.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Deeksha Kashyap, 2026</footer>
+
+  <!-- Project Pop-up Modal -->
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-top-controls">
+        <span id="modal-counter" class="modal-counter"></span>
+        <button type="button" id="modal-prev" class="modal-nav-btn" aria-label="Previous project">&#8592;</button>
+        <button type="button" id="modal-next" class="modal-nav-btn" aria-label="Next project">&#8594;</button>
+        <button type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-media">
+        <div class="modal-media-stage">
+          <img id="modal-img" src="" alt="">
+        </div>
+        <div id="modal-gallery-controls" class="modal-gallery-controls" hidden>
+          <button type="button" id="modal-img-prev" class="modal-gallery-btn"
+            aria-label="Previous photo">&#8249;</button>
+          <div id="modal-gallery-dots" class="modal-gallery-dots" role="tablist" aria-label="Project photos"></div>
+          <button type="button" id="modal-img-next" class="modal-gallery-btn" aria-label="Next photo">&#8250;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <div id="modal-link-wrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('.project-card'));
+      const modal = document.getElementById('project-modal');
+      const modalCard = modal.querySelector('.modal-card');
+      const modalMedia = modal.querySelector('.modal-media');
+      const modalImg = document.getElementById('modal-img');
+      const modalTitle = document.getElementById('modal-title');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalLinkWrap = document.getElementById('modal-link-wrap');
+      const modalCounter = document.getElementById('modal-counter');
+      const galleryControls = document.getElementById('modal-gallery-controls');
+      const galleryDots = document.getElementById('modal-gallery-dots');
+      const imgPrevBtn = document.getElementById('modal-img-prev');
+      const imgNextBtn = document.getElementById('modal-img-next');
+      const prevBtn = document.getElementById('modal-prev');
+      const nextBtn = document.getElementById('modal-next');
+      const closeBtn = modal.querySelector('.modal-close');
+      let currentIndex = 0;
+      let currentImages = [];
+      let currentImageIndex = 0;
+
+      function parseImages(card) {
+        const raw = card.getAttribute('data-imgs') || card.getAttribute('data-img') || '';
+        return raw.split(',').map(s => s.trim()).filter(Boolean);
+      }
+
+      function renderPhoto(photoIndex) {
+        if (!currentImages.length) {
+          modalCard.classList.add('no-media');
+          modalMedia.hidden = true;
+          galleryControls.hidden = true;
+          modalImg.removeAttribute('src');
+          modalImg.style.display = 'none';
+          return;
+        }
+
+        currentImageIndex = (photoIndex + currentImages.length) % currentImages.length;
+        modalCard.classList.remove('no-media');
+        modalMedia.hidden = false;
+        modalImg.style.display = 'block';
+        modalImg.src = currentImages[currentImageIndex];
+        modalImg.alt = `${modalTitle.textContent} (photo ${currentImageIndex + 1} of ${currentImages.length})`;
+
+        const hasMultiple = currentImages.length > 1;
+        galleryControls.hidden = !hasMultiple;
+        if (hasMultiple) {
+          Array.from(galleryDots.children).forEach((dot, i) => {
+            const active = i === currentImageIndex;
+            dot.classList.toggle('is-active', active);
+            dot.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+        }
+      }
+
+      function buildGalleryDots() {
+        galleryDots.innerHTML = '';
+        if (currentImages.length <= 1) return;
+        currentImages.forEach((_, i) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'modal-gallery-dot';
+          dot.setAttribute('role', 'tab');
+          dot.setAttribute('aria-label', `Photo ${i + 1}`);
+          dot.addEventListener('click', () => renderPhoto(i));
+          galleryDots.appendChild(dot);
+        });
+      }
+
+      modalImg.addEventListener('error', () => {
+        if (currentImages.length <= 1) {
+          modalMedia.hidden = true;
+          modalCard.classList.add('no-media');
+        }
+      });
+
+      function showProject(index) {
+        if (!cards.length) return;
+        currentIndex = (index + cards.length) % cards.length;
+        const card = cards[currentIndex];
+        const title = card.getAttribute('data-title') || '';
+        const desc = card.getAttribute('data-desc') || '';
+        const link = card.getAttribute('data-link') || '';
+        const linkText = card.getAttribute('data-link-text') || 'View Project &rarr;';
+
+        modalTitle.textContent = title;
+        modalDesc.textContent = desc;
+        modalCounter.textContent = `${currentIndex + 1} / ${cards.length}`;
+
+        currentImages = parseImages(card);
+        currentImageIndex = 0;
+        buildGalleryDots();
+        renderPhoto(0);
+
+        if (link) {
+          modalLinkWrap.innerHTML = `<p><a href="${link}" target="_blank" rel="noopener">${linkText}</a></p>`;
+        } else {
+          modalLinkWrap.innerHTML = '';
+        }
+      }
+
+      function openModal(index) {
+        showProject(index);
+        modal.removeAttribute('hidden');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        if (modal.hasAttribute('hidden')) return;
+        modal.setAttribute('hidden', '');
+        document.body.style.overflow = '';
+        if (cards[currentIndex]) {
+          cards[currentIndex].focus();
+        }
+      }
+
+      cards.forEach((card, index) => {
+        card.addEventListener('click', () => openModal(index));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openModal(index);
+          }
+        });
+      });
+
+      imgPrevBtn.addEventListener('click', () => renderPhoto(currentImageIndex - 1));
+      imgNextBtn.addEventListener('click', () => renderPhoto(currentImageIndex + 1));
+      prevBtn.addEventListener('click', () => showProject(currentIndex - 1));
+      nextBtn.addEventListener('click', () => showProject(currentIndex + 1));
+      closeBtn.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (modal.hasAttribute('hidden')) return;
+        if (e.key === 'Escape') {
+          closeModal();
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          showProject(currentIndex + 1);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          showProject(currentIndex - 1);
+        }
+      });
+
+      // Trap focus inside modal
+      modal.addEventListener('keydown', (e) => {
+        if (e.key === 'Tab') {
+          const focusable = Array.from(
+            modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')
+          ).filter(el => el.offsetParent !== null);
+          if (!focusable.length) return;
+          const first = focusable[0];
+          const last = focusable[focusable.length - 1];
+          if (e.shiftKey) {
+            if (document.activeElement === first) {
+              e.preventDefault();
+              last.focus();
+            }
+          } else {
+            if (document.activeElement === last) {
+              e.preventDefault();
+              first.focus();
+            }
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>
